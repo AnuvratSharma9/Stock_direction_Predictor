@@ -41,9 +41,9 @@ ticker_list = sorted(df_data["Ticker"].dropna().unique())
 
 # ---------------- LOAD MODELS ----------------
 models = {
-    "logistic": joblib.load("models/logistic_regression_pipeline.pkl"),
-    "gradientboost": joblib.load("models/gradient_boosting_pipeline.pkl"),
-    "xgboost": joblib.load("models/xgboost_pipeline.pkl")
+    "logistic": joblib.load("logistic_regression_pipeline.pkl"),
+    "gradientboost": joblib.load("gradient_boosting_pipeline.pkl"),
+    "xgboost": joblib.load("xgboost_pipeline.pkl")
 }
 
 # ---------------- HELPER FUNCTION ----------------
