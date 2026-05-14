@@ -42,7 +42,6 @@ ticker_list = sorted(df_data["Ticker"].dropna().unique())
 # ---------------- LOAD MODELS ----------------
 models = {
     "logistic": joblib.load("models/logistic_regression_pipeline.pkl"),
-    "randomforest": joblib.load("models/random_forest_pipeline.pkl"),
     "gradientboost": joblib.load("models/gradient_boosting_pipeline.pkl"),
     "xgboost": joblib.load("models/xgboost_pipeline.pkl")
 }
@@ -72,7 +71,7 @@ volume = st.sidebar.number_input("Volume", value=float(row["Volume"]))
 
 model_name = st.sidebar.selectbox(
     "Select Model",
-    ["logistic", "randomforest", "gradientboost", "xgboost"]
+    ["logistic",  "gradientboost", "xgboost"]
 )
 
 predict_btn = st.sidebar.button("🚀 Predict")
